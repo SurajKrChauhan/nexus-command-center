@@ -2,7 +2,7 @@
 
 A premium, SaaS-style workspace dashboard focused on projects, tasks, analytics, and team operations.
 
-> **Project status:** Foundation and product documentation. The live Vercel dashboard is currently deployed separately; frontend source has not yet been added to this repository. Supabase workspace tables and row-level security have been created in the connected project.
+> **Project status:** Foundation and product documentation. The current dashboard HTML source has now been added under `src/index.html`. The live Vercel dashboard remains deployed separately. Supabase workspace tables and row-level security have been created in the connected project.
 
 ## Product direction
 
@@ -49,7 +49,7 @@ Row Level Security (RLS) is enabled so authenticated users can access only their
 - [x] Create the NEXUS GitHub repository.
 - [x] Establish the Supabase workspace schema and RLS foundation.
 - [x] Document product scope and architecture.
-- [ ] Add the current frontend source.
+- [x] Add the current dashboard HTML source.
 - [ ] Connect the frontend to Supabase Auth and user sessions.
 - [ ] Persist projects and tasks through the Supabase client.
 - [ ] Add automated checks and deployment documentation.
