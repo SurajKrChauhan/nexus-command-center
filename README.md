@@ -1,64 +1,71 @@
 # NEXUS — Command Center
 
-A premium, SaaS-style workspace dashboard focused on projects, tasks, analytics, and team operations.
+<p align="center"><img src="assets/project-banner.svg" alt="NEXUS — Command Center project banner" width="100%"></p>
 
-> **Project status:** Foundation and product documentation. The current dashboard HTML source has now been added under `src/index.html`. The live Vercel dashboard remains deployed separately. Supabase workspace tables and row-level security have been created in the connected project.
+<p align="center"><strong>A focused workspace for projects, tasks and progress.</strong></p>
 
-## Product direction
+<p align="center">
+  <a href="https://nexus-command-center-suraj-87ce.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-Visit-7c3aed?style=for-the-badge" alt="Live demo"></a>
+  <a href="https://github.com/SurajKrChauhan/nexus-command-center"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github" alt="Source code"></a>
+</p>
 
-NEXUS is being shaped as a clean command center for managing day-to-day work:
+---
 
-- **Overview** — at-a-glance workspace metrics and activity.
-- **Projects** — organize work and track delivery progress.
-- **Tasks** — manage priorities, due dates, and completion.
-- **Analytics** — understand progress through clear visualizations.
-- **Workspace** — a foundation for secure, user-specific data.
+## Overview
 
-## Technology
+A SaaS-style productivity workspace foundation for organizing projects, tasks and work insights.
 
-- **Frontend / hosting:** Vercel
-- **Database / authentication:** Supabase
-- **Version control:** GitHub
+## Preview
 
-The Vercel project is intentionally maintained independently from this repository. No automatic GitHub-to-Vercel deployment connection is intended at this stage.
+The banner above is the project's branded cover. A real in-app screenshot or short demo GIF can be added here after capturing the current deployed interface; no mock screenshot is presented as a live product capture.
 
-## Repository layout
+## Features
 
-```text
-.
-├── docs/
-│   └── PRODUCT_OVERVIEW.md
-├── supabase/
-│   └── README.md
-├── .gitignore
-└── README.md
-```
+- Project and task management product direction
+- Priority, status and delivery progress tracking
+- Overview and analytics dashboard concepts
+- Supabase workspace schema with profiles, projects and tasks
+- Row Level Security foundation for user-owned records
 
-## Backend foundation
+## Live demo
 
-The Supabase project currently contains these tables:
+**[Open NEXUS — Command Center →](https://nexus-command-center-suraj-87ce.vercel.app/)**
 
-- `profiles` — user profile data linked to Supabase Auth.
-- `projects` — projects owned by an authenticated user.
-- `tasks` — tasks associated with a user's projects.
+## Getting started
 
-Row Level Security (RLS) is enabled so authenticated users can access only their own records. See [the backend notes](supabase/README.md).
+### Requirements
 
-## Current roadmap
+- A modern web browser
+- Git (optional, for cloning)
 
-- [x] Create the NEXUS GitHub repository.
-- [x] Establish the Supabase workspace schema and RLS foundation.
-- [x] Document product scope and architecture.
-- [x] Add the current dashboard HTML source.
-- [ ] Connect the frontend to Supabase Auth and user sessions.
-- [ ] Persist projects and tasks through the Supabase client.
-- [ ] Add automated checks and deployment documentation.
+### Installation
 
-## Local development
+The repository currently documents the product and backend foundation. Review `supabase/README.md` and the project documentation before connecting a frontend. Configure Supabase credentials through environment variables; never commit service-role keys or other secrets.
 
-Frontend setup instructions will be added with the application source. Do not put Supabase service-role keys or other secrets in client-side code or commit them to Git.
+## Tech and implementation
 
-## Project links
+This repository is maintained as a web project. See the source files for the exact implementation and dependencies. Deployment: [Live application](https://nexus-command-center-suraj-87ce.vercel.app/).
 
-- Live dashboard: https://nexus-command-center-suraj-87ce.vercel.app/
-- GitHub: https://github.com/SurajKrChauhan/nexus-command-center
+## Project structure
+
+The repository keeps its application source and supporting files at the paths shown in the GitHub file browser. Check the root directory for the current entry point and configuration.
+
+## Roadmap
+
+- [x] Publish the project repository
+- [x] Provide a live demo
+- [x] Document core features and local setup
+- [ ] Add verified application screenshots and a short walkthrough GIF
+- [ ] Continue improving accessibility, reliability and mobile polish
+
+## Security and privacy
+
+Do not commit API keys, access tokens, passwords or other secrets. Keep private configuration in local environment files and hosting-provider environment settings.
+
+## Feedback
+
+Found an issue or have an improvement idea? Open a [GitHub Issue](https://github.com/SurajKrChauhan/nexus-command-center/issues).
+
+---
+
+<p align="center">Built with curiosity by <strong>Suraj Kumar Chauhan</strong>.</p>
